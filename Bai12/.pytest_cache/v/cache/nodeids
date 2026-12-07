@@ -1,0 +1,9 @@
+[
+  "test_loc_don.py::test_200000_don",
+  "test_loc_don.py::test_keep_last_bien",
+  "test_loc_don.py::test_khong_co_va_toan_bo_huy",
+  "test_loc_don.py::test_khong_xoa_trong_vong_lap",
+  "test_loc_don.py::test_message",
+  "test_loc_don.py::test_tai_cho",
+  "test_loc_don.py::test_xoa_don_huy_lien_nhau"
+]
